@@ -10,6 +10,7 @@ grid = [
     [ 0, 0, 0, 0, 0 ]
 ]
 
+
 start_r = int(input("Start row: "))
 start_c = int(input("Start col: "))
 goal_r = int(input("Goal row: "))

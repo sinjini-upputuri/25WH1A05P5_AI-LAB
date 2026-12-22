@@ -1,7 +1,7 @@
 rows = 5
 cols = 5
 
-# 0 = open path, 1 = wall
+# 0 = open block, 1 = closed block
 grid = [
     [ 0, 0, 1, 0, 0 ],
     [ 0, 0, 1, 0, 1 ],

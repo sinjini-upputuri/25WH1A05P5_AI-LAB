@@ -1,4 +1,3 @@
-# Input Graph
 graph = {
     'A': ['B', 'C'],
     'B': ['A', 'C', 'D'],
@@ -7,7 +6,6 @@ graph = {
     'E': ['C', 'D']
 }
 
-# Reward points for each node
 rewards = {
     'A': 6,
     'B': 9,
@@ -19,7 +17,6 @@ rewards = {
 visitedNodes = []
 collected = []
 
-# DFS function
 def dfs(visitedNodes, graph, node):
     if node not in visitedNodes:
         print(node, end=" ")
@@ -28,7 +25,6 @@ def dfs(visitedNodes, graph, node):
         for neighbour in graph[node]:
             dfs(visitedNodes, graph, neighbour)
 
-# Driver Code
 snode = input("Enter Starting Node (A, B, C, D, or E): ").upper()
 
 print("RESULT :")
